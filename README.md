@@ -1,47 +1,74 @@
-<div align="center">
-  <h1>Hi 👋, I'm Gabiden Sagintay</h1>
-  <h3>⚡ Computer Science Student & Cybersecurity Enthusiast from Kazakhstan 🇰🇿</h3>
-</div>
+# Gabiden Sagintay
 
-<br>
+**Information Security Engineering · Kazakhstan 🇰🇿**
 
-<p align="center">
-  I work mainly with Linux environments and Python, building security tools and learning practical vulnerability analysis. I experiment with automation to understand how real attacks and defenses work.
-</p>
+I’m an Information Systems student interested in how systems work, how they fail, and how to make them more resilient.
+
+My focus is on security infrastructure, monitoring, network security, and automation. I prefer learning through hands-on experimentation, building tools, investigating system behavior, and understanding both attack and defense mechanisms.
 
 ---
 
-### 🎯 Core Interests
-- **Network Enumeration & OSINT**
-- **Vulnerability Research (CVE)**
-- **Pentesting Methodology & Active Directory Exploitation**
+## ⚙️ What I Work On
+
+I approach information security through three interconnected areas:
+
+### 01 — BUILD
+*Creating tools and automating security workflows.*
+
+- Python & Bash scripting
+- Security Tool Development
+- Log Processing & Automation
+- API Integration
+
+### 02 — OBSERVE
+*Understanding system behavior and identifying suspicious activity.*
+
+- SIEM & Log Analysis
+- Network Traffic Analysis
+- Security Monitoring
+- Detection Engineering
+- Incident Investigation
+
+### 03 — SECURE
+*Understanding infrastructure and improving its security posture.*
+
+- Linux & Windows Security
+- Network Security
+- Active Directory
+- Identity & Access Management
+- System Hardening
+- Vulnerability Assessment
+
+### Tools & Technologies
+
+| Domain | Tools |
+| :--- | :--- |
+| **Programming** | Python, Bash, SQL |
+| **Systems** | Linux, Windows Server |
+| **Network Security** | Nmap, Wireshark |
+| **Monitoring & SIEM** | Splunk, Elastic, Wazuh |
+| **Identity & AD** | BloodHound, Active Directory |
+| **Web Security** | Burp Suite |
+| **Development** | Git, PostgreSQL |
 
 ---
 
-## 💼 Featured Projects
+## 🛠️ Selected Projects
 
-| Project | Description | Tech Stack |
+| Project | What it does | Stack |
 | :--- | :--- | :--- |
-| <a href="https://github.com/wakemeupat5am/ezbuster">⛺ **EZbuster**</a> | Simple and fast directory brute-forcing tool for web servers. | `Python` `HTTP Automation` |
-| <a href="https://github.com/wakemeupat5am/cyberdorm">🐛 **Cyberdorm**</a> | Network scanner designed to legacy hosts, perform port scanning, and cross-reference known vulnerabilities using a local CVE database. | `Python` `Sockets` `CVE DB` |
-| <a href="https://github.com/wakemeupat5am/netrat">👓 **Simple Recon**</a> | Lightweight reconnaissance utility that simplifies the process of gathering basic information about domains and hosts. | `Bash` `OS Utilities` |
-| <a href="https://github.com/wakemeupat5am/bestAIAssistant">🤖 **Best AI Assistant**</a> | Minimalistic AI-powered assistant designed to help with scientific research and knowledge exploration. | `Python` `LLM APIs` |
+| [**CyberDorm**](https://github.com/wakemeupat5am/cyberdorm) | Network discovery and security assessment tool with ICMP-based scanning, configurable Nmap profiles, NVD vulnerability lookup, and PDF report generation. | `Python` `Nmap` `NVD` `ReportLab` |
 
 ---
 
-## 📝 Security Writeups & CTF
+## 🔬 Security Research & Writeups
 
-| Target / Machine | Platform | Difficulty | Key Takeaways / Technique | Link |
+Technical notes and practical investigations from security labs, CTF competitions, and cybersecurity platforms.
+
+| Platform | Target / Challenge | Difficulty | Category | Writeup |
 | :--- | :--- | :--- | :--- | :--- |
-| **Active Directory Path** | Hack The Box | `Medium / Hard` | Kerberoasting, AS-REP Roasting, AD Delegation | [Notes 🗒️](#) |
-| **Example Box Name** | Hack The Box | `Hard` | FTP exploitation, KeePass cracking, Privilege Escalation | [Writeup ✍️](#) |
-| **CTF Event 2026** | Jeopardy CTF | `Mixed` | Network Forensic analysis, Reverse Engineering | [Writeup ✍️](#) |
-
-> 💡 *Примечание: Замени примеры в таблице выше на свои реальные машины/челленджи (например, из твоего Obsidian) и добавь ссылки на репозиторий с райтапами или свой блог.*
-
----
-
-## 💻 Tech Stack
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+<!-- Hack The Box machines -->
+<!-- HTB Sherlocks -->
+<!-- CTF competitions -->
+<!-- Other security labs -->
 
