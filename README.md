@@ -6,12 +6,13 @@ I’m an Information Systems student interested in how systems work, how they fa
 
 My focus is on security infrastructure, monitoring, network security, and automation. I prefer learning through hands-on experimentation, building tools, investigating system behavior, and understanding both attack and defense mechanisms.
 
----
+--- 
 
 ## 🛠️ Selected Projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
+| [**Linux Hardening v1**](https://github.com/wakemeupat5am/LinuxHardening) | Mini homelab about Linux Hardening, mainly Alma Linux. It features: package/vulnerability management, access control, ssh hardening, apache and so on. | `Linux` `SSH` `Apache` `Hardening` |
 | [**CyberDorm**](https://github.com/wakemeupat5am/cyberdorm) | Network discovery and security assessment tool with ICMP-based scanning, configurable Nmap profiles, NVD vulnerability lookup, and PDF report generation. | `Python` `Nmap` `NVD` `ReportLab` |
 
 ---
