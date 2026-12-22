@@ -16,14 +16,14 @@ My focus is on security infrastructure, monitoring, network security, and automa
 | [**CyberDorm**](https://github.com/wakemeupat5am/cyberdorm) | Network discovery and security assessment tool with ICMP-based scanning, configurable Nmap profiles, NVD vulnerability lookup, and PDF report generation. | `Python` `Nmap` `NVD` `ReportLab` |
 
 ---
-
+<!-- 
 ## 🔬 Security Research & Writeups
 
 Technical notes and practical investigations from security labs, CTF competitions, and cybersecurity platforms.
 
 | Platform | Target / Challenge | Difficulty | Category | Writeup |
 | :--- | :--- | :--- | :--- | :--- |
-<!-- Hack The Box machines -->
+Hack The Box machines -->
 <!-- HTB Sherlocks -->
 <!-- CTF competitions -->
 <!-- Other security labs -->
