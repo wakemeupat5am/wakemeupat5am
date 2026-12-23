@@ -18,7 +18,8 @@ My focus is on security infrastructure, monitoring, network security, and automa
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**Ultimate Wazuh**](https://github.com/wakemeupat5am/UltimateWazuh) | Continuation of my Linux Hardening Homelab. This lab focuses on Wazuh, WAF and Detection Engineering techniques. | `Wazuh` `WAF` `Detection Engineering` `Incident Response` |
+<!-- 
+| [**Ultimate Wazuh**](https://github.com/wakemeupat5am/UltimateWazuh) | Continuation of my Linux Hardening Homelab. This lab focuses on Wazuh, WAF and Detection Engineering techniques. | `Wazuh` `WAF` `Detection Engineering` `Incident Response` | -->
 | [**Linux Hardening v1**](https://github.com/wakemeupat5am/LinuxHardening) | Mini homelab about Linux Hardening, mainly Alma Linux. It features: package/vulnerability management, access control, ssh hardening, apache and so on. | `Linux` `SSH` `Apache` `Hardening` |
 | [**CyberDorm**](https://github.com/wakemeupat5am/cyberdorm) | Network discovery and security assessment tool with ICMP-based scanning, configurable Nmap profiles, NVD vulnerability lookup, and PDF report generation. | `Python` `Nmap` `NVD` `ReportLab` |
 
