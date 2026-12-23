@@ -6,7 +6,7 @@ I’m an Information Systems student interested in how systems work, how they fa
 
 My focus is on security infrastructure, monitoring, network security, and automation. I prefer learning through hands-on experimentation, building tools, investigating system behavior, and understanding both attack and defense mechanisms.
 
-[![HTB Profile](./htb.svg)](https://app.hackthebox.com/public/users/1888503)
+[![HTB Profile](htb.svg)](https://app.hackthebox.com/public/users/1888503)
 
 
 --- 
