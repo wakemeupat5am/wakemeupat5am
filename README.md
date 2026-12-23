@@ -8,7 +8,7 @@ My focus is on security infrastructure, monitoring, network security, and automa
 
 --- 
 
-## 🛠️ Selected Projects
+## 🛠️ Things that I loved to work on
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
