@@ -6,7 +6,15 @@ I’m an Information Systems student interested in how systems work, how they fa
 
 My focus is on security infrastructure, monitoring, network security, and automation. I prefer learning through hands-on experimentation, building tools, investigating system behavior, and understanding both attack and defense mechanisms.
 
-[![HTB Badge](https://www.htbbadge.tech/api/badge?user=1888503)](https://app.hackthebox.com/public/users/1888503)
+<p align="center">
+  <a href="https://app.hackthebox.com/public/users/1888503">
+    <img src="https://shields.io" alt="HTB Profile" />
+    <img src="https://shields.io" alt="HTB Rank" />
+    <img src="https://shields.io" alt="HTB Global" />
+    <img src="https://shields.io" alt="HTB Flags" />
+  </a>
+</p>
+
 
 --- 
 
