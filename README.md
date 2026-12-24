@@ -18,6 +18,7 @@ My focus is on security infrastructure, monitoring, network security, and automa
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
+| [**Container Security**](https://github.com/wakemeupat5am/ContainerSecurity) | Homelab centered around Hardening K3s and Docker. Still in progress | `Docker` `K3s` `Container` `DevSecOps` |
 | [**Linux Hardening v1**](https://github.com/wakemeupat5am/LinuxHardening) | Mini homelab about Linux Hardening, mainly Alma Linux. It features: package/vulnerability management, access control, ssh hardening, apache and so on. | `Linux` `SSH` `Apache` `Hardening` |
 | [**CyberDorm**](https://github.com/wakemeupat5am/cyberdorm) | Network discovery and security assessment tool with ICMP-based scanning, configurable Nmap profiles, NVD vulnerability lookup, and PDF report generation. | `Python` `Nmap` `NVD` `ReportLab` |
 <!-- 
